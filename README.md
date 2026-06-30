@@ -1,16 +1,16 @@
-# ▶️ YouTube Clone (Frontend)
+#  YouTube Clone (Frontend)
 
 A fully responsive YouTube homepage clone built using HTML and CSS. This project replicates the layout, design, and overall user interface of YouTube’s homepage, providing a realistic front-end experience.
 
 The clone includes video thumbnails, navigation sidebar, header section, and responsive grid layout. Each video thumbnail is linked to its original YouTube video, allowing users to directly access real content.
 
 
-## 🌐 Live Demo
+##  Live Demo
 
 🔗 https://mubashir-rashid-awan.github.io/Youtube-Clone/
 
 
-## 🚀 Features
+##  Features
 
 - Fully responsive design (works on mobile, tablet, and desktop)  
 - YouTube homepage UI recreation  
@@ -19,13 +19,13 @@ The clone includes video thumbnails, navigation sidebar, header section, and res
 - Clean and organized layout using HTML & CSS  
 - Modern flexbox and grid-based design  
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5  
 - CSS3  
 
 
-## 📁 Project Structure
+##  Project Structure
 
 Youtube-Clone/   
 │   
@@ -39,12 +39,12 @@ Youtube-Clone/
 ├── readme.md/      
 
 
-## 🎯 Purpose
+##  Purpose
 
 This project was created to practice and improve front-end development skills, especially in layout design, responsive behavior, and replicating real-world user interfaces. It focuses on writing clean, structured code and understanding modern CSS techniques.
 
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add JavaScript functionality  
 - Implement video player page  
@@ -52,7 +52,7 @@ This project was created to practice and improve front-end development skills, e
 - Add dark mode  
 
 
-## 👨‍💻 Author
+##  Author
 
 Mubashir Rashid  
 
