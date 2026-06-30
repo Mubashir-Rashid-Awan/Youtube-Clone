@@ -57,6 +57,6 @@ This project was created to practice and improve front-end development skills, e
 Mubashir Rashid  
 
 
-## 💡 Tagline
+##  Tagline
 
 Recreating YouTube, one pixel at a time 
